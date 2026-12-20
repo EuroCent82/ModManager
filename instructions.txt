@@ -1,7 +1,6 @@
-Mod Manager 1.0.2
+Mod Manager 1.0.3
 A PineLoader mod for Pionero Capital.
-It turns mods on and off in the game settings.
-The key has its own row.
+The main menu gets a Mod-Manager button and a window for installed mods.
 
 Author
   EuroCent82
@@ -11,10 +10,10 @@ Site
   https://pineloader.dev
 
 Releases
-  PineLoader 1.0.4
+  PineLoader 1.1.0-alpha
   https://github.com/EuroCent82/PineLoader/releases/latest
 
-  Mod Manager 1.0.2
+  Mod Manager 1.0.3
   https://github.com/EuroCent82/ModManager/releases/latest
 
 Install
@@ -23,19 +22,19 @@ Install PineLoader first. Then install Mod Manager.
 
 1. PineLoader
 
-   Download PineLoader 1.0.4:
+   Download PineLoader 1.1.0-alpha:
    https://github.com/EuroCent82/PineLoader/releases/latest
 
-   The file is PineLoader-1.0.4-win-x64.zip.
+   The file is PineLoader-1.1.0-alpha-win-x64.zip.
    Unpack it into a folder named PineLoader next to the game.
    Close the game before adding a mod.
 
 2. Mod Manager
 
-   Download Mod Manager 1.0.2:
+   Download Mod Manager 1.0.3:
    https://github.com/EuroCent82/ModManager/releases/latest
 
-   The file is ModManager-1.0.2.zip.
+   The file is ModManager-1.0.3.zip.
    Copy the ModManager folder from that zip into:
 
    Pionero Capital\PineLoader\Mods\
@@ -45,8 +44,10 @@ Install PineLoader first. Then install Mod Manager.
    PineLoader\Mods\ModManager\ModManager.dll
 
    Start the game through PineLoader, or press Play in Steam.
-   Open Settings. The Mod-Manager tab sits after Keyboard.
+   Open the main menu and choose Mod-Manager.
 
-On and off use the same bar as VSync.
-The key is the row under that bar and uses the game's key button.
+The window lists installed mods, their descriptions, and the options from each config.
+A click on the plug turns a mod on or off for the next start.
+Saved options are written to the matching file in PineLoader\Config.
+Only mods that are present are listed.
 Glovebox works without this mod.

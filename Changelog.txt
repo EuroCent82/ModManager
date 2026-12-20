@@ -1,29 +1,17 @@
+[b]Mod Manager 1.0.3[/b]
+Das Hauptmenü bekommt den Knopf [b]Mod-Manager[/b].
+Das Fenster zeigt die installierten Mods, ihre Beschreibungen und die Optionen aus der jeweiligen Config.
+Ein Klick auf den Stecker schaltet eine Mod für den nächsten Start ein oder aus.
+Der Hauptmenü-Patch arbeitet auch, wenn das aktuelle Spiel schon eine gefüllte Einstellungsliste hat. Die Liste bleibt, wie das Spiel sie geschrieben hat.
+Braucht [b]PineLoader 1.1.0-alpha[/b].
+The main menu gets a [b]Mod-Manager[/b] button.
+The window lists installed mods, their descriptions, and the options from each config.
+A click on the plug turns a mod on or off for the next start.
+The main-menu patch also works when the current game already has a filled settings list. The list stays as the game wrote it.
+Needs [b]PineLoader 1.1.0-alpha[/b].
+
 [b]Mod Manager 1.0.2[/b]
 [b]Zahlenfelder[/b] für Warehouse (Middle/High) und Tuition im Menü. Menüaufbau bereinigt (Schreibtisch-Schritt blockiert den Katalog nicht mehr). Robusterer Pak-Patch und Fehleranzeige bei Hook-Mismatches.
 [b]Numeric fields[/b] for Warehouse (Middle/High) and Tuition in the settings menu. Cleaned up menu generation (desk step no longer blocks catalog). More robust pak patching and error reporting for hook mismatches.
 Braucht [b]PineLoader 1.1.0-alpha[/b].
 Needs [b]PineLoader 1.1.0-alpha[/b].
-
-[b]Mod Manager 1.0.1[/b]
-Ein Schalter für [b]sofort[/b] schreibt [code]Running[/code] und lässt [code]Enabled[/code], wie es war.
-Ein Schalter für den [b]nächsten Start[/b] schreibt [code]Enabled[/code].
-Das Menü-Log ist [code]Logs\mod-manager.txt[/code].
-Die lokale Seite schickt das Zeichen aus [code]Cache\mod-manager.token[/code].
-Ein falscher Hash schreibt nichts.
-Ein später Fehler legt die Abschnitte dieses Starts zurück.
-Vor dem ersten Schreiben eines Starts wird die Pak nach [code]Cache\mod-manager-pak.bin[/code] kopiert.
-Braucht [b]PineLoader 1.0.4[/b].
-Die ZIP enthält keine Pak. Die Mod schreibt das Menü, wenn sie läuft.
-A switch for [b]right now[/b] writes [code]Running[/code] and leaves [code]Enabled[/code] as it was.
-A switch for the [b]next start[/b] writes [code]Enabled[/code].
-The menu log is [code]Logs\mod-manager.txt[/code].
-The local page sends the token from [code]Cache\mod-manager.token[/code].
-A wrong hash writes nothing.
-A later failure puts this start's sections back.
-Before the first write of a start, the pak is copied to [code]Cache\mod-manager-pak.bin[/code].
-Needs [b]PineLoader 1.0.4[/b].
-The zip does not contain a pak. The mod writes the menu when it runs.
-
-[b]1.0.0[/b]
-Der Reiter [b]Mod-Manager[/b] sitzt hinter [b]Tastatur[/b].
-The [b]Mod-Manager[/b] tab sits after [b]Keyboard[/b].
